@@ -1,0 +1,27 @@
+{
+  "placement": [
+    {
+      "count": 20,
+      "type": "minecraft:count"
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "height": {
+        "max_inclusive": {
+          "absolute": 48
+        },
+        "type": "minecraft:uniform",
+        "min_inclusive": {
+          "absolute": -13
+        }
+      },
+      "type": "minecraft:height_range"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ],
+  "feature": "newindustrial:cinnabar"
+}

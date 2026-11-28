@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#newindustrial:dry",
+  "features": "newindustrial:niter",
+  "step": "underground_ores"
+}

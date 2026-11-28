@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "all": "newindustrial:block/deepslate_orthoclase_ore"
+  },
+  "parent": "minecraft:block/cube_all"
+}

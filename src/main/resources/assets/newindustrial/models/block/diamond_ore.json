@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "all": "newindustrial:block/diamond_ore"
+  },
+  "parent": "minecraft:block/cube_all"
+}

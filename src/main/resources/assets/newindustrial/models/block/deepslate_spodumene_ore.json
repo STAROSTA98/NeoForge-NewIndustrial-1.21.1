@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "all": "newindustrial:block/deepslate_spodumene_ore"
+  },
+  "parent": "minecraft:block/cube_all"
+}

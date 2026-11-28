@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "all": "newindustrial:block/spodumene_ore"
+  },
+  "parent": "minecraft:block/cube_all"
+}

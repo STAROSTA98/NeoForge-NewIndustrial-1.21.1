@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_river",
+  "features": "newindustrial:native_gold_placer",
+  "step": "underground_ores"
+}

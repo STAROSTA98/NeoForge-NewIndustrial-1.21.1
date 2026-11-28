@@ -1,0 +1,11 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "newindustrial:hematite",
+    "newindustrial:chalcopyrite",
+    "newindustrial:chalcopyrite_specks",
+    "newindustrial:cassiterite"
+  ],
+  "step": "underground_ores"
+}

@@ -1,0 +1,6 @@
+{
+  "step": "underground_ores",
+  "biomes": "#minecraft:is_overworld",
+  "features": "newindustrial:stibnite",
+  "type": "neoforge:add_features"
+}

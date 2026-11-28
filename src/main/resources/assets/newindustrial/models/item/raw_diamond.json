@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "layer0": "newindustrial:item/raw_diamond"
+  },
+  "parent": "minecraft:item/generated"
+}

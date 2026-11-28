@@ -1,0 +1,18 @@
+{
+  "config": {
+    "targets": [
+      {
+        "target": {
+          "block": "minecraft:granite",
+          "predicate_type": "minecraft:block_match"
+        },
+        "state": {
+          "Name": "newindustrial:molybdenite_ore"
+        }
+      }
+    ],
+    "discard_chance_on_air_exposure": 0,
+    "size": 6
+  },
+  "type": "minecraft:ore"
+}

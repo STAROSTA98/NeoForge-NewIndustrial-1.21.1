@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#newindustrial:oil_biomes",
+  "features": "newindustrial:oil",
+  "step": "underground_ores"
+}

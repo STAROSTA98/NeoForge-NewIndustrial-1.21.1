@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "layer0": "newindustrial:item/raw_spodumene"
+  },
+  "parent": "minecraft:item/generated"
+}
