@@ -12,6 +12,13 @@ displayName = "${mod_name}"
 description = "Development scaffold for New Industrial."
 
 [[dependencies."${mod_id}"]]
+modId = "create"
+type = "required"
+versionRange = "[6.0.10,6.1.0)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies."${mod_id}"]]
 modId = "neoforge"
 type = "required"
 versionRange = "[${neo_version},)"

@@ -22,6 +22,9 @@ public final class NewIndustrial {
     public NewIndustrial(IEventBus modEventBus) {
         ModOres.register(modEventBus);
         ModOil.register(modEventBus);
+        MachineMenu.MENUS.register(modEventBus);
+        EarlyDrives.register();
+        TestMachines.register(modEventBus);
         FEATURES.register("ore_sheet", () -> new OreSheetFeature(OreConfiguration.CODEC));
         FEATURES.register("gold_quartz_vein", () -> new GoldQuartzVeinFeature(OreConfiguration.CODEC));
         FEATURES.register("near_lava_ore", () -> new NearLavaOreFeature(OreConfiguration.CODEC));
@@ -36,6 +39,7 @@ public final class NewIndustrial {
                 .displayItems((parameters, output) -> {
                     ModOres.addCreativeItems(output);
                     output.accept(ModOil.BUCKET.get());
+                    TestMachines.creative(output);
                 })
                 .build());
         CREATIVE_TABS.register(modEventBus);

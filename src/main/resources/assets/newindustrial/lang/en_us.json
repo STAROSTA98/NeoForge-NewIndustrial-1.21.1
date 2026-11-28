@@ -107,5 +107,22 @@
   "block.newindustrial.pegmatite": "Pegmatite",
   "block.newindustrial.metamorphic_rock": "Metamorphic Rock",
   "block.newindustrial.sedimentary_rock": "Sedimentary Rock",
-  "block.newindustrial.kimberlite": "Kimberlite"
+  "block.newindustrial.kimberlite": "Kimberlite",
+  "block.newindustrial.early_washer": "Промывочная машина",
+  "block.newindustrial.early_stonecutter": "Камнерез с кремнём",
+  "block.newindustrial.sand_mold_press": "Пресс песчаных форм",
+  "block.newindustrial.early_smelter": "Ранняя плавильня",
+  "block.newindustrial.early_crusher": "Ранняя дробилка",
+  "item.newindustrial.washed_hematite": "Промытый гематит",
+  "item.newindustrial.crushed_hematite": "Дроблёный гематит",
+  "item.newindustrial.crushed_andesite": "Дроблёный андезит",
+  "item.newindustrial.ingot_template": "Каменный шаблон слитка",
+  "item.newindustrial.sand_ingot_mold": "Песчаная форма слитка",
+  "item.newindustrial.fired_sand_ingot_mold": "Обожжённая песчаная форма",
+  "item.newindustrial.slag": "Шлак",
+  "item.newindustrial.wooden_bucket": "Wooden Bucket",
+  "item.newindustrial.wooden_water_bucket": "Wooden Water Bucket",
+  "block.newindustrial.early_crank": "Ранняя рукоять",
+  "block.newindustrial.early_water_wheel": "Раннее водяное колесо",
+  "block.newindustrial.early_bellows": "Мехи"
 }

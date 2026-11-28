@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "newindustrial:sand_ingot_mold"
+  },
+  "result": {
+    "id": "newindustrial:fired_sand_ingot_mold",
+    "count": 1
+  },
+  "experience": 0,
+  "cookingtime": 200
+}

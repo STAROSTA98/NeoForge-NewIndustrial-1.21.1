@@ -12,6 +12,32 @@ base {
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
+repositories {
+    maven { url = 'https://maven.createmod.net' }
+    maven { url = 'https://maven.ithundxr.dev/snapshots' }
+}
+
+def localCreateJar = providers.gradleProperty('localCreateJar').getOrElse('run/mods/create-1.21.1-6.0.10.jar')
+if (file(localCreateJar).exists()) {
+    def extractLocalCreateApi = tasks.register('extractLocalCreateApi', Copy) {
+        from(zipTree(localCreateJar)) { include 'META-INF/jarjar/*.jar'; eachFile { path = name }; includeEmptyDirs = false }
+        into(layout.buildDirectory.dir('localCreateApi'))
+    }
+    tasks.named('compileJava') { dependsOn extractLocalCreateApi }
+}
+
+dependencies {
+    if (file(localCreateJar).exists()) {
+        compileOnly files(localCreateJar)
+        compileOnly fileTree('build/localCreateApi') { include '*.jar' }
+    } else {
+    compileOnly('com.simibubi.create:create-1.21.1:6.0.10-280:slim') { transitive = false }
+    compileOnly('net.createmod.ponder:ponder-neoforge:1.0.82+mc1.21.1')
+    compileOnly('dev.engine-room.flywheel:flywheel-neoforge-api-1.21.1:1.0.6')
+    compileOnly('com.tterrag.registrate:Registrate:MC1.21-1.3.0+67')
+    }
+}
+
 neoForge {
     version = project.neo_version
 
